@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/MYScenes/Scenes/Heathy.unity
+    guid: 0b6a886d3ed343f4faf97741c3edb51d
+  - enabled: 1
+    path: Assets/MYScenes/Scenes/MainMenu.unity
+    guid: ae0f887e235ee33448dc9562c555d93e
+  - enabled: 1
+    path: Assets/MYScenes/Scenes/GameScene.unity
+    guid: 8b09c29f8dc72a340aa6e796a149f21c
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: 9e7be553448fa2546aea5752021cbcf7, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 4164bd2865f5cad42b11d770c287d214, type: 3}

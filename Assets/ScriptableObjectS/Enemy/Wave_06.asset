@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57babb67cd257974da79dca25fd86dbf, type: 3}
+  m_Name: Wave_06
+  m_EditorClassIdentifier: 
+  waveNum: 6
+  waveName: "\u6CE2\u6B21 6"
+  waveDescription: "\u575A\u6301\u4F4F\uFF0C\u5C31\u5269\u6700\u540E\u4E00\u6CE2\u4E86"
+  duration: 180
+  timeBetween: 10
+  enemyTypes:
+  - enemyPrefab: {fileID: 4444225157754203767, guid: 63281e7be7a40ab448781987a88629a7, type: 3}
+    enemyType: 0
+    count: 20
+    spawnPoints:
+    - {fileID: 4832741895378474189, guid: ce92b0cc00355394496b723743b1ae6f, type: 3}
+    - {fileID: 8290890839047116710, guid: 6294db10cace9a04bb4b66a5972260b3, type: 3}
+    - {fileID: 1129273072866474556, guid: 0a5343194739b804d85f448307113610, type: 3}
+    spawnDelayVariation: 0.216
+    customMultiplier: 0
+  - enemyPrefab: {fileID: 5494130214861071160, guid: e45b20155336c0b4f9a363970467f029, type: 3}
+    enemyType: 1
+    count: 20
+    spawnPoints:
+    - {fileID: 504865491553766169, guid: 7e86f6c7b6ea172428cb2ee7a673d15f, type: 3}
+    - {fileID: 3087915996064906607, guid: 626aedc129fb3fb4a93e40ded67c145d, type: 3}
+    - {fileID: 2710625172639005732, guid: ae53e0776b10ecb4983d64c65bf45a9f, type: 3}
+    - {fileID: 7802306243740643722, guid: 983c9b4b926d50548a852aa95265bea4, type: 3}
+    spawnDelayVariation: 0.216
+    customMultiplier: 0
+  - enemyPrefab: {fileID: 3591505458120512847, guid: ee1d86203f53f454ea527f910e706b9a, type: 3}
+    enemyType: 2
+    count: 20
+    spawnPoints:
+    - {fileID: 8477293581034074394, guid: 9dcc90d0f57e88645acadbcac6728d2d, type: 3}
+    - {fileID: 812975922105728136, guid: e63c285071d17b042876ad40c47ae4da, type: 3}
+    - {fileID: 7037931985987963779, guid: f6045c0c8a53027489b25d712b09a261, type: 3}
+    - {fileID: 3087915996064906607, guid: b8bcd16cbca354642bcf6afe8198821f, type: 3}
+    - {fileID: 1129273072866474556, guid: 0a5343194739b804d85f448307113610, type: 3}
+    - {fileID: 7802306243740643722, guid: 983c9b4b926d50548a852aa95265bea4, type: 3}
+    spawnDelayVariation: 0.198
+    customMultiplier: 0
+  spawnIntervate: 3
+  perfect: 1
+  great: 0.8
+  good: 0.6
+  rewardMultiplier: 5
+  perfaceClearEvent:
+    eventName: 
+    message: 
+    rewardPoints: 100
+    messageColor: {r: 1, g: 1, b: 1, a: 1}
+    soundEffect: {fileID: 0}
+    visualEffect: {fileID: 0}
+    healPlayer: 0
+    healAmount: 0
+    refillAmmo: 0
+  greatClearEvent:
+    eventName: 
+    message: 
+    rewardPoints: 100
+    messageColor: {r: 1, g: 1, b: 1, a: 1}
+    soundEffect: {fileID: 0}
+    visualEffect: {fileID: 0}
+    healPlayer: 0
+    healAmount: 0
+    refillAmmo: 0
+  goodClearEvent:
+    eventName: 
+    message: 
+    rewardPoints: 100
+    messageColor: {r: 1, g: 1, b: 1, a: 1}
+    soundEffect: {fileID: 0}
+    visualEffect: {fileID: 0}
+    healPlayer: 0
+    healAmount: 0
+    refillAmmo: 0
+  timeEndEvent:
+    eventName: 
+    message: 
+    rewardPoints: 100
+    messageColor: {r: 1, g: 1, b: 1, a: 1}
+    soundEffect: {fileID: 0}
+    visualEffect: {fileID: 0}
+    healPlayer: 0
+    healAmount: 0
+    refillAmmo: 0
+  waveStartEvent:
+    eventName: 
+    message: 
+    rewardPoints: 100
+    messageColor: {r: 1, g: 1, b: 1, a: 1}
+    soundEffect: {fileID: 0}
+    visualEffect: {fileID: 0}
+    healPlayer: 0
+    healAmount: 0
+    refillAmmo: 0
+  betweenWavesEvent:
+    eventName: 
+    message: 
+    rewardPoints: 100
+    messageColor: {r: 1, g: 1, b: 1, a: 1}
+    soundEffect: {fileID: 0}
+    visualEffect: {fileID: 0}
+    healPlayer: 0
+    healAmount: 0
+    refillAmmo: 0
+  enemyHealthMultiplier: 3.5
+  enemyDamageMultiplier: 3.5
+  enemySpeedMultiplier: 3.5
+  baseReward: 100
+  perfectRewardBonus: 200
+  greatRewardBonus: 100
+  goodRewardBonus: 50

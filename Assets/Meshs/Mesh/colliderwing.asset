@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: colliderwing
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 276
+    topology: 0
+    firstVertex: 0
+    vertexCount: 50
+    localAABB:
+      m_Center: {x: 0, y: 0.6160042, z: -2.79579}
+      m_Extent: {x: 0.5444, y: 0.30483627, z: 0.24109149}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: []
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 00000100020000000200030004000100000004000500010005000600010005000700060003000200080002000900080002000a000900070009000a0007000a000600030008000b000a0002000c000a000c000d000c000e000d000c000f000e00010006001000010010001100100012001100100013001200120013000e0006000a0014000a000d0014000e0014000d000600140015000600150010001400160015001000150016001000160013001400170016000e0017001400130017000e001300160017000c0018000f000c00190018001a001800190012001a0011001a001b00180012001b001a000f0018001b001b000e000f001b0012000e0002001a001900020001001a00010011001a00020019000c001c001d001e001c001e001f0004001c001f0004001f00050005001f0020000500200007001d0008001e001e00080009001e00090021000700200021000700210009001d000b000800210022001e002100230022002200230024002200240025001f00260020001f002700260026002700280026002800290024002900280020002a00210021002a002300240023002a0020002b002a00200026002b002a002b002c00260029002c0026002c002b0024002c0029002a002c002d0024002a002d0024002d002c00220025002e0022002e002f0030002f002e0028002700300030002e00310028003000310031002e0025002500240031002400280031001e002f0030001e0030001f001f00300027001e0022002f00
+  m_Skin: []
+  m_VertexData:
+    m_CurrentChannels: 3
+    m_VertexCount: 50
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 1200
+    _typelessdata: 1cec253e69519f3ee0f529c09174113f502e25bf7abe02bf931de73e5305593f2bbe40c0422b49bf123281be548c10bf931de73e5305593fe6da2ec0378a41bf788906bed427243f1cec253e69519f3e2e8023c09d15013f22485e3ca90b5d3f0000000069519f3ee0f529c00000000044860dbfc25255bf000000005c05593f2bbe40c000000000f1d193be3b1975bfa31de73eace0673f2bbe40c0ed8f67bf8d5e9a3e8d5e9abe00000000b5e0673f2bbe40c000000000f304353ff30435bf000000006405593fe6da2ec000000000adc9223e94be7c3f00000000b5e0673fe6da2ec000000000f304353ff304353fa31de73eace0673fe6da2ec0ed8f67bf8d5e9a3e8d5e9a3e0000000069519f3e2e8023c000000000c5baa03e030f733f931de73e7289153fcae128c0991320bffdc949bee94d413fa31de73efef0633f63342cc034b221bfd146d03e53f4283fcc5d0b3ff6f0633f63342cc034b2213fd146d03e53f4283fc45d0b3f7289153fcae128c09913203ffdc949bee94d413fa31de73ef6f0633f445c42c083c31ebfb3b93c3ed53343bf931de73e051a283fab093fc0331823bfdd2ed5be340e26bfc45d0b3ffc19283fab093fc03318233fdd2ed5be340e26bfcc5d0b3ff6f0633f445c42c083c31e3fb3b93c3ed53343bfa31de73e34bc6b3fe6da2ec023aa24bf71403a3f1f5b743ea31de73e34bc6b3f2bbe40c056701fbfac4c353f7d3eaabecc5d0b3f2cbc6b3f2bbe40c056701f3fac4c353f7d3eaabecc5d0b3f34bc6b3fe6da2ec023aa243f71403a3f1f5b743ec45d0b3fed820d3fe37f2ac02b601a3fb8e641bfd729803e931de73eed820d3fe37f2ac02b601abfb8e641bfd729803e931de73e7713203f2a633cc0fc632abffdf52bbffc85a6bec45d0b3f7713203f2a633cc0fc632a3ffdf52bbffc85a6be1cec25be69519f3ee0f529c0917411bf502e25bf7abe02bf1cec25be69519f3e2e8023c09d1501bf544c5e3ca90b5d3f931de7be5305593fe6da2ec0378a413f788906bed427243f931de7be5305593f2bbe40c0422b493f123281be548c10bfa31de7beace0673f2bbe40c0ed8f673f8d5e9a3e8d5e9abea31de7beace0673fe6da2ec0ed8f673f8d5e9a3e8d5e9a3e931de7be7289153fcae128c09913203ffdc949bee94d413fa31de7befef0633f63342cc034b2213fd146d03e53f4283fcc5d0bbff6f0633f63342cc034b221bfd146d03e53f4283fc45d0bbf7289153fcae128c0991320bffdc949bee94d413fa31de7bef6f0633f445c42c083c31e3fb3b93c3ed53343bf931de7be051a283fab093fc03318233fdd2ed5be340e26bfc45d0bbffc19283fab093fc0331823bfdd2ed5be340e26bfcc5d0bbff6f0633f445c42c083c31ebfb3b93c3ed53343bfa31de7be34bc6b3fe6da2ec023aa243f71403a3f1f5b743ea31de7be34bc6b3f2bbe40c056701f3fac4c353f7d3eaabecc5d0bbf2cbc6b3f2bbe40c056701fbfac4c353f7d3eaabecc5d0bbf34bc6b3fe6da2ec023aa24bf71403a3f1f5b743ec45d0bbfed820d3fe37f2ac02b601abfb8e641bfd729803e931de7beed820d3fe37f2ac02b601a3fb8e641bfd729803e931de7be7713203f2a633cc0fc632a3ffdf52bbffc85a6bec45d0bbf7713203f2a633cc0fc632abffdf52bbffc85a6be
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0.6160042, z: -2.79579}
+    m_Extent: {x: 0.5444, y: 0.30483627, z: 0.24109149}
+  m_MeshUsageFlags: 2
+  m_BakedConvexCollisionMesh:
+  m_BakedTriangleCollisionMesh:
+  m_MeshOptimized: 1

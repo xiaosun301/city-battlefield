@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - FX
+  - Target
+  - Metal
+  - ExplosiveBarrel
+  - Carpet
+  - Concrete
+  - Dirt
+  - Glass
+  - grass
+  - Gravel
+  - Rock
+  - Snow
+  - Water
+  - Wood
+  - Bullet
+  - Enemy
+  - Treeain
+  - Money
+  - Car
+  - Underside
+  - CDoor
+  - Wheel
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Gun
+  - Item
+  - minimap
+  - Ground
+  - Buliding
+  - Terrain
+  - Enemy
+  - Car
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0a07245c5f24aea4ea48f6fc382b9f45
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ShootingAudio: {instanceID: 0}
+  - ReloadLeft: {instanceID: 0}
+  - ReloadOutOf: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
